@@ -1,0 +1,514 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <script>
+      try {
+        var t = localStorage.getItem("om-theme");
+        if (!t && matchMedia("(prefers-color-scheme: dark)").matches)
+          t = "night";
+        if (t) document.documentElement.setAttribute("data-theme", t);
+      } catch (e) {}
+    </script>
+    <title>Om Singh · Founder of Nexera & Nexerawebs</title>
+    <meta
+      name="description"
+      content="Om Singh: full-stack developer, researcher and forex analyst. Founder of NEXERA and GrowWithWebs."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;700&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap"
+    />
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+      
+      * {
+        scrollbar-width: none;
+      }
+
+    </style>
+  </head>
+
+  <body>
+    <!-- ============================ HEADER ============================ -->
+    <header class="top">
+      <div class="wrap">
+        <a class="brand" href="#top" aria-label="Om Singh, back to top"
+          ><span>O</span>Om Singh</a
+        >
+        <nav class="nav" aria-label="Sections">
+          <a href="#about">About</a><a href="#skills">Skills</a
+          ><a href="#ventures">Ventures</a><a href="#goals">Goals</a
+          ><a href="#life">Life</a>
+        </nav>
+        <div class="themes" role="group" aria-label="Colour theme">
+          <span class="themes__pick" aria-hidden="true"></span>
+          <button
+            type="button"
+            data-theme="paper"
+            aria-pressed="true"
+            aria-label="Warm paper theme"
+            title="Warm Paper"
+            style="--sw1: #eee9df; --sw2: #e4572e"
+          ></button>
+          <button
+            type="button"
+            data-theme="mist"
+            aria-pressed="false"
+            aria-label="Cool mist theme"
+            title="Cool Mist"
+            style="--sw1: #eaf0f6; --sw2: #2f5bff"
+          ></button>
+          <button
+            type="button"
+            data-theme="sage"
+            aria-pressed="false"
+            aria-label="Sage studio theme"
+            title="Sage Studio"
+            style="--sw1: #e9eee4; --sw2: #1f7a4d"
+          ></button>
+          <button
+            type="button"
+            data-theme="night"
+            aria-pressed="false"
+            aria-label="Night theme"
+            title="Night"
+            style="--sw1: #12110e; --sw2: #ff6b3d"
+          ></button>
+        </div>
+        <div class="clock" aria-label="Current time in India">
+          <span id="clock">--:--</span>&nbsp;IST
+        </div>
+        <a class="btn" href="#contact">Say hello</a>
+      </div>
+      <i></i>
+    </header>
+
+    <main id="top">
+      <!-- ============================ 1 · HERO ============================ -->
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="wrap">
+          <div>
+            <p class="label"><b>●</b>Portfolio / 2026</p>
+            <h1 id="hero-title">Om<br /><em>Singh</em></h1>
+            <p class="role">
+              Developer, researcher and forex analyst, building toward financial
+              independence.
+            </p>
+            <p class="lead">
+              I’m 18, studying BCA, and running two agencies. I like turning
+              messy ideas into working products, and messy markets into clear
+              decisions.
+            </p>
+            <div class="actions">
+              <a class="btn" href="#contact"
+                >Work with me
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2.2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M7 17 17 7M8 7h9v9" /></svg></a>
+              <a class="btn btn--ghost" href="#ventures">See my ventures</a>
+            </div>
+          </div>
+          <!-- PHOTO: replace assets/om.jpg with your own picture (same name) or change the src. Keep it 4:5 for best framing. -->
+          <figure class="portrait" data-tilt>
+            <img
+              src="assets/WhatsApp Image 2026-10-04 at 22,35,05-Picsart-AiImageEnhancer (1).jpeg"
+              width="640"
+              height="800"
+              alt="Portrait of Om Singh, smiling, in a navy zip polo"
+            />
+            <span class="sticker">Founder · NEXERA &amp; NexeraWebs</span>
+          </figure>
+        </div>
+      </section>
+
+      <div class="marquee" aria-hidden="true">
+        <div id="marquee">
+          <span>Full-stack development</span><span>Research</span
+          ><span>Data analysis</span><span>Forex Analytics</span
+          ><span>Prompt engineering</span><span>Graphic designing</span>
+        </div>
+      </div>
+
+      <!-- ============================ 2 · ABOUT ============================ -->
+      <section class="section" id="about">
+        <div class="wrap about">
+          <div class="reveal">
+            <p class="label"><b>01</b>About</p>
+            <h2 class="h2">Young, curious and <em>in a hurry</em>.</h2>
+            <p class="big">
+              Jack Of All Trades <br />
+              and mastering each of them.
+            </p>
+          </div>
+          <div class="reveal" style="--d: 120ms">
+            <p>
+              I’m Om, a first-semester BCA student. I started with HTML, and
+              kept going until I could build a whole product from the database
+              to the button.
+            </p>
+            <p>
+              Alongside code I study Financial markets. Have Strong foundation
+              in Trading especially forex, and treating trading as, patience and
+              risk control. Research and data are the thread that ties
+              everything together.
+            </p>
+            <dl class="stats">
+              <div>
+                <dt>Years old</dt>
+                <dd>18</dd>
+              </div>
+              <div>
+                <dt>Agencies founded</dt>
+                <dd>2</dd>
+              </div>
+              <div>
+                <dt>Skills I use daily</dt>
+                <dd>6</dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================ 3 · SKILLS ============================ -->
+      <section class="section" id="skills">
+        <div class="wrap">
+          <p class="label reveal"><b>02</b>What I do</p>
+          <h2 class="h2 reveal">
+            Six skills, one <em>habit</em>: finishing things.
+          </h2>
+          <!-- To add a skill, copy one <article class="skill"> block -->
+          <article class="skill reveal">
+            <span class="n">01</span>
+            <h3>Full-stack development</h3>
+            <p>
+              Aiming to become a Professional Full-stack engineer.
+            </p>
+            <ul class="chips">
+              <li>Strong Front-end</li>
+              <li>Basic Back-end</li>
+              <li>Databases</li>
+            </ul>
+          </article>
+          <article class="skill reveal">
+            <span class="n">02</span>
+            <h3>Research</h3>
+            <p>
+              Product, market and competitor research. Using Programming & Osint
+              Skills to Enhance the work even further
+            </p>
+            <ul class="chips">
+              <li>Market</li>
+              <li>Competitors</li>
+              <li>Sourcing</li>
+            </ul>
+          </article>
+          <article class="skill reveal">
+            <span class="n">03</span>
+            <h3>Data analysis</h3>
+            <p>
+              Turning messy numbers into answer. Using LLMs & python for Clean
+              and fast result
+            </p>
+            <ul class="chips">
+              <li>Spreadsheets</li>
+              <li>Dashboards</li>
+              <li>Statistics</li>
+            </ul>
+          </article>
+          <article class="skill reveal">
+            <span class="n">04</span>
+            <h3>Trading</h3>
+            <p>
+              Already been through TA, FA, PA, SMC and ICT(basic) and now
+              learning advance heatmaps and actual Data rather than assumption
+              analysis
+            </p>
+            <ul class="chips">
+              <li>Forex</li>
+              <li>Probability</li>
+              <li>Statistics</li>
+            </ul>
+          </article>
+          <article class="skill reveal">
+            <span class="n">05</span>
+            <h3>Prompt engineering</h3>
+            <p>
+              Getting dependable, useful work out of AI models through clear
+              prompts, structure and checks.
+            </p>
+            <ul class="chips">
+              <li>Prompt design</li>
+              <li>Workflows</li>
+              <li>Real Time Data</li>
+            </ul>
+          </article>
+          <article class="skill reveal">
+            <span class="n">06</span>
+            <h3>Graphic design</h3>
+            <p>
+              Layout, type and colour that make an idea look finished and
+              trustworthy.
+            </p>
+            <ul class="chips">
+              <li>Branding</li>
+              <li>Layout</li>
+              <li>Social</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <!-- ============================ 4 · VENTURES ============================ -->
+      <section class="section" id="ventures">
+        <div class="wrap">
+          <p class="label reveal"><b>03</b>Ventures</p>
+          <h2 class="h2 reveal">Two agencies, <em>one founder</em>.</h2>
+          <div class="duo">
+            <article id="nexera-agency" class="card venture reveal">
+              <span class="num">01</span>
+              <h3>NEXERA</h3>
+              <span class="label">Founder · Research agency</span>
+              <p>
+                Market research for e-commerce sellers: product and competitor
+                research, review analysis and profit modelling, so decisions
+                rest on evidence instead of guesses.
+              </p>
+              <ul class="chips">
+                <li>Research</li>
+                <li>Analytics</li>
+                <li>E-commerce</li>
+                <li class="explore-agency">Click to Explore</li>
+
+              </ul>
+            </article>
+            <article
+              id="growwithwebs-agency"
+              class="card venture reveal"
+              style="--d: 120ms"
+            >
+              <span class="num">02</span>
+              <h3>NexeraWebs</h3>
+              <span class="label">Founder · Web agency</span>
+              <p>
+                Websites and tools for local businesses such as gyms, schools,
+                salons and clinics, designed to bring in customers and be easy
+                to run.
+              </p>
+              <ul class="chips">
+                <li>Web design</li>
+                <li>Full-stack</li>
+                <li>Local business</li>
+                <li class="explore-agency">Click to Explore</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================ 5 · GOALS ============================ -->
+      <section class="section" id="goals">
+        <div class="wrap">
+          <p class="label reveal"><b>04</b>Goals</p>
+          <h2 class="h2 reveal">Three roles, <em>one direction</em>.</h2>
+          <div class="trio">
+            <article class="card goal reveal">
+              <span class="n">1</span>
+              <h3>Software engineer</h3>
+              <p>
+                A good one: clean code, sound systems, products people rely on.
+              </p>
+            </article>
+            <article class="card goal reveal" style="--d: 100ms">
+              <span class="n">2</span>
+              <h3>Profitable trader</h3>
+              <p>
+                Fundamentals first, strict RRR, and a long record instead of one
+                lucky trade.
+              </p>
+            </article>
+            <article class="card goal reveal" style="--d: 200ms">
+              <span class="n">3</span>
+              <h3>Successful founder</h3>
+              <p>
+                Grow NEXERA and NexeraWebs, and build something bigger on top
+                of them.
+              </p>
+            </article>
+          </div>
+          <div class="north reveal">
+            <div>
+              <span class="label">North star</span>
+              <h3>Financial <em>independence</em></h3>
+            </div>
+            <p>
+              All three paths lead here: freedom to choose my work, my time, my
+              next project and Learn things because i like to, not have to
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================ 6 · LIFE ============================ -->
+      <section class="section" id="life">
+        <div class="wrap">
+          <p class="label reveal"><b>05</b>Beyond the screen</p>
+          <h2 class="h2 reveal">Personal <em>Hobbies</em>.</h2>
+          <div class="tiles">
+            <article class="card tile reveal">
+              <span class="label">Music</span>
+              <div>
+                <h3>Guitar</h3>
+                <p>Where I go to slow down.</p>
+              </div>
+            </article>
+            <article class="card tile reveal" style="--d: 80ms">
+              <span class="label">Martial arts</span>
+              <div>
+                <h3>Boxing&Calisthenic</h3>
+                <p>Body as sharp as mind</p>
+              </div>
+            </article>
+            <article class="card tile reveal" style="--d: 160ms">
+              <span class="label">Mind</span>
+              <div>
+                <h3>Psychology</h3>
+                <p>Not letting emotions drive my decisions.</p>
+              </div>
+            </article>
+            <article class="card tile reveal" style="--d: 240ms">
+              <span class="label">Universe</span>
+              <div>
+                <h3>Astronomy</h3>
+                <p>Always trying to understand <i>Universe</i>.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================ 7 · CONTACT ============================ -->
+      <section class="section contact" id="contact">
+        <div class="wrap">
+          <p class="label reveal"><b>06</b>Contact</p>
+          <h2 class="h2 reveal">Let’s build <em>something</em>.</h2>
+          <!-- EDIT: change the links, text and data-copy values here -->
+          <div class="reveal">
+            <a class="row" href="mailto:omsinghp2008@gmail.com"
+              ><span class="label">Email</span><b>omsinghp2008@gmail.com</b
+              ><button
+                class="copy"
+                type="button"
+                data-copy="omsinghp2008@gmail.com"
+              >
+                Copy</button
+              ><svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M7 17 17 7M8 7h9v9" /></svg
+            ></a>
+            <a class="row" href="tel:+919520903782"
+              ><span class="label">Phone</span><b>+91 95209 03782</b
+              ><button class="copy" type="button" data-copy="+91 95209 03782">
+                Copy</button
+              ><svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M7 17 17 7M8 7h9v9" /></svg
+            ></a>
+            <a
+              class="row"
+              href="https://instagram.com/not_your.umesh"
+              target="_blank"
+              rel="noopener"
+              ><span class="label">Instagram</span><b>@not_your.umesh</b
+              ><span></span
+              ><svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M7 17 17 7M8 7h9v9" /></svg
+            ></a>
+            <a
+              class="row"
+              href="https://www.linkedin.com/in/om-singh-4935b5427"
+              target="_blank"
+              rel="noopener"
+              ><span class="label">LinkedIn</span><b>in/om-singh-4935b5427</b
+              ><span></span
+              ><svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M7 17 17 7M8 7h9v9" /></svg
+            ></a>
+            <a
+              class="row"
+              href="https://www.github.com/omsinghG2008"
+              target="_blank"
+              rel="noopener"
+              ><span class="label">Git-hub</span><b>omsinghG2008</b
+              ><span></span
+              ><svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M7 17 17 7M8 7h9v9" /></svg
+            ></a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="wrap">
+        <span>© 2026 Om Singh</span
+        ><span>Founder, NEXERA</span
+        ><a href="#top">Back to top ↑</a>
+      </div>
+    </footer>
+
+    <script src="js/main.js" defer></script>
+  </body>
+</html>
